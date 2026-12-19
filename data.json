@@ -1,0 +1,44 @@
+{
+  "name": "Helge Drews",
+  "location": "Lübeck",
+  "source": "https://www.helgedrews.de/llms.txt",
+  "en": {
+    "role": "AI Voice & Web Engineer",
+    "tagline": "Senior fullstack engineer and AI consultant from Lübeck. Web applications with Next.js and React, AI telephony for practices and vendor-neutral AI consulting for companies in the DACH region.",
+    "focusTitle": "What I do",
+    "focus": [
+      { "title": "AI telephony", "text": "Vendor-neutral advice on AI phone assistants for practices: provider comparison, costs and a GDPR check.", "url": "https://www.helgedrews.de/en/ki-telefonie" },
+      { "title": "AI voice", "text": "What a phone assistant takes over when nobody can pick up.", "url": "https://www.helgedrews.de/ki-telefonassistent" },
+      { "title": "Web engineering", "text": "Modern web applications with Next.js, React and TypeScript. Fast, accessible and GDPR-compliant.", "url": "https://www.helgedrews.de/en/web-engineering" },
+      { "title": "AI consulting", "text": "Vendor-neutral consulting, talks and hands-on workshops, from honest analysis to implementation.", "url": "https://www.helgedrews.de/en/ai-consulting" }
+    ],
+    "offerTitle": "How to start",
+    "offer": "The first call is free. For websites, website checks, AI telephony and AI consulting you get the fixed price in writing afterwards.",
+    "linksTitle": "Links",
+    "contactLabel": "Contact",
+    "contactUrl": "https://www.helgedrews.de/en/contact"
+  },
+  "de": {
+    "role": "AI Voice & Web Engineer",
+    "tagline": "Senior Fullstack Engineer und KI-Berater aus Lübeck. Web-Applikationen mit Next.js und React, KI-Telefonie für Praxen und anbieterneutrale KI-Beratung für Unternehmen im DACH-Raum.",
+    "focusTitle": "Schwerpunkte",
+    "focus": [
+      { "title": "KI-Telefonie", "text": "Anbieterneutrale Beratung zu KI-gestützten Telefonassistenten für Praxen.", "url": "https://www.helgedrews.de/ki-telefonie" },
+      { "title": "AI Voice", "text": "Was ein KI-Telefonassistent übernimmt, wenn niemand ans Telefon geht.", "url": "https://www.helgedrews.de/ki-telefonassistent" },
+      { "title": "Web Engineering", "text": "Moderne Web-Applikationen mit Next.js, React und TypeScript. Schnell, barrierefrei und DSGVO-konform.", "url": "https://www.helgedrews.de/web-engineering" },
+      { "title": "KI-Beratung", "text": "Anbieterneutrale Beratung, Vorträge und Workshops, von der ehrlichen Analyse bis zur Umsetzung.", "url": "https://www.helgedrews.de/ki-beratung" }
+    ],
+    "offerTitle": "So geht es los",
+    "offer": "Das Erstgespräch ist kostenlos. Für Websites, Website-Checks, KI-Telefonie und KI-Beratung erhalten Sie den Festpreis danach schriftlich.",
+    "linksTitle": "Links",
+    "contactLabel": "Kontakt",
+    "contactUrl": "https://www.helgedrews.de/kontakt"
+  },
+  "links": [
+    { "label": "Website", "url": "https://www.helgedrews.de" },
+    { "label": "Blog", "url": "https://www.helgedrews.de/blog" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/helge-drews/" },
+    { "label": "Xing", "url": "https://www.xing.com/profile/Helge_Drews" },
+    { "label": "GitHub", "url": "https://github.com/dahelg" }
+  ]
+}

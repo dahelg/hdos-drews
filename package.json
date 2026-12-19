@@ -1,27 +1,35 @@
 {
     "name": "hdos-drews",
-    "version": "1.4.0",
+    "version": "2.0.0",
     "description": "Get to know Helge Drews via `npx hdos-drews`.",
     "bin": {
         "drews": "index.js",
         "hdos-drews": "index.js"
     },
-    "dependencies": {
-        "chalk": "^4.1.0",
-        "cli-welcome": "^2.2.2"
-    },
     "keywords": [
         "helge drews",
         "helge",
         "drews",
-        "lübeck"
+        "lübeck",
+        "ai voice",
+        "web engineering"
     ],
     "license": "MIT",
     "main": "index.js",
     "repository": "dahelg/hdos-drews",
     "author": {
         "name": "Helge Drews",
-        "email": "dev@hdrews.de",
-        "url": "https://twitter.com/helgedrews"
+        "url": "https://www.helgedrews.de"
+    },
+    "files": [
+        "index.js",
+        "lib.js",
+        "data.json"
+    ],
+    "engines": {
+        "node": ">=18"
+    },
+    "scripts": {
+        "test": "node --test"
     }
 }
